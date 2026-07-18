@@ -30,7 +30,7 @@
 - **Job Queue for Expirations:** Redis-backed Bull queue automatically expires unpaid orders after 15 minutes and publishes expiration events.
 - **Stripe Payments:** Idempotent payment handlers processing secure transactions via Stripe API.
 - **Kubernetes & Skaffold:** Instant hot-reloading for local development and production-ready configurations with health checks.
-- **Shared NPM Package:** Centralized error handling, middleware, and event interfaces via `@satickserv/common`.
+- **Shared NPM Package:** Centralized error handling, middleware, and event interfaces via `@ticketingorg1/common`.
 - **Server-Side Rendering (SSR):** Next.js frontend handles cross-cluster HTTP requests during SSR for SEO and performance.
 
 ---
